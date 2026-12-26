@@ -16,6 +16,10 @@ See [the full case](skills/ethos/exemplos/tintas.md) of an invented paint brand 
 
 It does not make up proof, does not promise sales and does not decide for you. We found no study that tests brand territories as a whole. The [research notes](skills/ethos/references/pesquisa.md) list findings from neighboring fields, including the ones that disagree. Remove client names and confidential details before sharing material.
 
+## Why Ethos
+
+In the *Iliad*, the word appears in the plural for the places horses are used to going back to. It also means custom and character. The link to brands is our own reading: a territory is the place a brand returns to so often that it starts to say who the brand is.
+
 ## Installation
 
 In Claude Code:

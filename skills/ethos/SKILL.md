@@ -10,7 +10,7 @@ description: >-
   "esse influenciador ou essa collab tem a ver com a gente?", "nossas ações
   estão desconexas" ou quando trouxer territórios prontos para revisar. Em
   inglês: brand territory, sponsorship fit, brand platform. Não define
-  posicionamento, não gera insight, não escreve briefing nem slogan, e não trata
+  posicionamento, caráter nem voz da marca, não gera insight, não escreve briefing nem slogan, e não trata
   de território criativo (o visual e o tom de uma campanha) nem geográfico.
 license: MIT
 metadata:

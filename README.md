@@ -10,6 +10,10 @@ Serve para quando a marca patrocina, contrata influenciador e faz parceria, e as
 
 Uma skill é um conjunto de instruções que ensina a IA a fazer um trabalho. Esta serve para quem cuida do próprio negócio e para quem trabalha com marcas de outras pessoas.
 
+## Por que Ethos
+
+Na *Ilíada*, a palavra aparece no plural para dizer os lugares a que os cavalos estão acostumados a voltar. Ela também significa costume e caráter. A ligação com marca é interpretação nossa: território é o lugar a que a marca volta tantas vezes que passa a dizer quem ela é.
+
 ## Experimente
 
 Copie um destes e complete com o seu caso:

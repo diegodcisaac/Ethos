@@ -32,6 +32,10 @@ Esta página reúne as fontes. A recomendação é sempre ler o original.
 
 Nenhum desses autores tem ligação com este projeto. O que cada estudo mediu, e o que não foi lido por inteiro, está em [pesquisa.md](skills/ethos/references/pesquisa.md).
 
+## O nome
+
+*Ethos* como lugar a que se volta está no [léxico homérico de Cunliffe](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:cunliffe_lex-n4503), que cita a *Ilíada* 6.511. Os sentidos de costume e caráter estão no [Liddell e Scott](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:middle-liddell.perseus-eng2-n14626). A ligação com marca é interpretação deste projeto.
+
 ## Formato
 
 A skill segue a especificação [Agent Skills](https://agentskills.io).
