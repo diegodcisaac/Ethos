@@ -1,0 +1,40 @@
+# Ethos: brand territories
+
+**Choose the themes your brand wants to be part of, say what it thinks about them, and know what to turn down.**
+
+[Versão em português](README.md)
+
+> **Language note.** The skill and its example are written in Brazilian Portuguese. It replies in the language you write in.
+
+## What it does
+
+A skill is a set of instructions that teaches an AI how to do a job. This one helps you pick a few themes beyond your product, turn each into a point of view, and draw a boundary to decide which sponsorships, creators, events and partnerships belong.
+
+It works in six layers: positioning, theme, point of view, boundary, fronts (presence, campaigns, people, alliances) and consistency. Every proposal ends as yes, yes on one condition, no, or ask first.
+
+See [the full case](skills/ethos/exemplos/tintas.md) of an invented paint brand (in Portuguese).
+
+It does not make up proof, does not promise sales and does not decide for you. We found no study that tests brand territories as a whole. The [research notes](skills/ethos/references/pesquisa.md) list findings from neighboring fields, including the ones that disagree. Remove client names and confidential details before sharing material.
+
+## Installation
+
+In Claude Code:
+
+```
+/plugin marketplace add diegodcisaac/ethos
+/plugin install ethos@ethos
+```
+
+In other agents, with [Node.js](https://nodejs.org) 22.20 or newer:
+
+```bash
+npx skills add diegodcisaac/ethos -g
+```
+
+In the Claude app, compress the `ethos` folder inside `skills` and upload it. See the [official help](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+
+## Credits and license
+
+Organizing themes, narrative and fit criteria is common market practice and did not start here. This skill combines it with academic research. Sources in [CREDITOS.md](CREDITOS.md) (in Portuguese).
+
+Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
