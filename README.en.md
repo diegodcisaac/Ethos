@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-en-dark.jpg">
+  <img src="assets/banner-en.jpg" alt="Banner. On the left, the name Ethos and the line: The themes your brand wants to be part of, what it thinks and what to turn down. On the right, Chocolat the bear at work">
+</picture>
+
 # Ethos: brand territories
 
 **Choose the themes your brand wants to be part of, say what it thinks about them, and know what to turn down.**
@@ -7,6 +12,8 @@
 > **Language note.** The skill and its example are written in Brazilian Portuguese. It replies in the language you write in.
 
 ## What it does
+
+![Chocolat stands at the gate of a white fence and decides which boxes may come in](assets/chocolat-cena.jpg)
 
 A skill is a set of instructions that teaches an AI how to do a job. This one helps you pick a few themes beyond your product, turn each into a point of view, and draw a boundary to decide which sponsorships, creators, events and partnerships belong.
 
@@ -41,4 +48,4 @@ In the Claude app, compress the `ethos` folder inside `skills` and upload it. Se
 
 Organizing themes, narrative and fit criteria is common market practice and did not start here. This skill combines it with academic research. Sources in [CREDITOS.md](CREDITOS.md) (in Portuguese).
 
-Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI. [MIT](LICENSE).
+Made by [Diego Isaac](https://diegoisaac.com.br), a brand strategist exploring AI, with the help of Chocolat, the personal AI assistant you see in the pictures. [MIT](LICENSE).

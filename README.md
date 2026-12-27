@@ -1,4 +1,7 @@
-![ethos](assets/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Ethos e a frase: Os temas em que a marca quer estar, o que ela pensa sobre eles e o que recusar. À direita, a ursa Chocolat em cena">
+</picture>
 
 # Ethos: territórios de marca
 
@@ -52,6 +55,8 @@ Leia [o caso inteiro](skills/ethos/exemplos/tintas.md).
 
 ## O que você recebe
 
+![Chocolat, no portão de uma cerca branca, decide quais pacotes podem entrar](assets/chocolat-cena.jpg)
+
 1. Uma ficha por território, com ponto de vista, critérios e vetos.
 2. Uma página com o conjunto e o papel de cada um.
 3. Um parecer para cada proposta, com o motivo e a resposta pronta para enviar.
@@ -102,7 +107,9 @@ Encontrou um erro? [Abra uma issue](https://github.com/diegodcisaac/ethos/issues
 
 ## Autor
 
-Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA.
+<img src="assets/chocolat.png" align="right" width="120" alt="Chocolat, uma ursa marrom com uma pequena flor branca junto à orelha">
+
+Feito por [Diego Isaac](https://diegoisaac.com.br), estrategista de marcas explorando a IA, com a ajuda da Chocolat, a assistente pessoal de IA que aparece nas imagens desta página.
 
 ## Licença
 
