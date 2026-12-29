@@ -86,13 +86,13 @@ A ideia de base é antiga: marcas emprestam significado de pessoas, lugares, eve
 
 **Limite.** Os dados britânicos são de 1999, e as marcas são grandes.
 
-### 9. Em causas, encaixe sozinho não explicou a resposta
+### 9. Em causas, o encaixe isolado não explicou a resposta
 
 **Fato.** Meta-análise de 162 estudos sobre responsabilidade social, publicados de 1996 a 2021. O efeito médio na resposta das pessoas foi pequeno e positivo (g de 0,29). Causas com muito e com pouco encaixe não diferiram de forma detectável (p = 0,49). A impressão de que a empresa age por convicção teve papel central na resposta. [Carrillat e outros, 2025](https://doi.org/10.1007/s10551-024-05704-0).
 
 **O que muda aqui.** Quando o tema é uma causa, mostre compromisso antes de explicar a ligação com o produto.
 
-**Limite.** Os resultados variam muito entre os estudos (I² de 97%). São experimentos, e não vendas.
+**Limite.** Os resultados variam muito entre os estudos (I² de 97%). São resultados de experimentos, e não de vendas.
 
 ### 10. Na bolsa, o efeito mudou de sinal
 

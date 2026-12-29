@@ -1,12 +1,12 @@
 # Créditos
 
-Esta página reúne as fontes. A recomendação é sempre ler o original.
+Esta página reúne as fontes do projeto. Recomendamos a leitura dos originais.
 
 ## A estrutura
 
-**O que já é prática de mercado:** escolher temas ligados ao posicionamento, dar a cada um uma narrativa, separar o que encaixa do que precisa de ajuste e repetir com consistência. Nada disso nasceu aqui.
+**O que já é prática de mercado:** escolher temas ligados ao posicionamento, dar a cada um uma narrativa, separar o que se encaixa do que exige ajuste e repetir com consistência. Nenhuma dessas práticas é criação deste projeto.
 
-**O que é formulação daqui:** as cinco perguntas para escolher o tema, o jeito de escrever essenciais, desejáveis e vetos, as quatro condições do ajuste, a regra de decisão, a regra de saída, os modelos, os textos e o exemplo.
+**O que é formulação deste projeto:** as cinco perguntas para escolher o tema, a forma de redigir essenciais, desejáveis e vetos, as quatro condições do ajuste, a regra de decisão, a regra de saída, os modelos, os textos e o exemplo.
 
 ## A pesquisa
 
@@ -34,12 +34,12 @@ Nenhum desses autores tem ligação com este projeto. O que cada estudo mediu, e
 
 ## O nome
 
-*Ethos* como lugar a que se volta está no [léxico homérico de Cunliffe](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:cunliffe_lex-n4503), que cita a *Ilíada* 6.511. Os sentidos de costume e caráter estão no [Liddell e Scott](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:middle-liddell.perseus-eng2-n14626). A ligação com marca é interpretação deste projeto.
+*Ethos* como lugar a que se retorna está no [léxico homérico de Cunliffe](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionaries.v1:cunliffe_lex-n4503), que cita a *Ilíada* 6.511. Os sentidos de costume e caráter estão no [Liddell e Scott](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:middle-liddell.perseus-eng2-n14626). A aplicação a marcas é interpretação deste projeto.
 
 ## Formato
 
 A skill segue a especificação [Agent Skills](https://agentskills.io).
 
-## Viu algo errado?
+## Correções
 
-Se você é autor de uma ideia citada, ou conhece a fonte melhor do que esta página, [abra uma issue](https://github.com/diegodcisaac/ethos/issues). Crédito errado é erro, e será corrigido.
+Se você é autor de uma ideia citada ou identificou um erro de atribuição, [abra uma issue](https://github.com/diegodcisaac/ethos/issues).

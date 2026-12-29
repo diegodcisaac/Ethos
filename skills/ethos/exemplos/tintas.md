@@ -1,12 +1,12 @@
 # Exemplo: uma marca de tintas
 
-A Caiada é uma marca inventada de tintas para casa, vendida em lojas de bairro. As ações e os números também são inventados.
+A Caiada é uma marca fictícia de tintas para casa, vendida em lojas de bairro. As ações e os números também são fictícios.
 
 ## O pedido
 
 > "Este ano patrocinamos uma corrida, um camarote de São João, uma feira de decoração e um influenciador que visita mansões. Agora chegou proposta de um reality de reformas. Vale a pena?"
 
-A IA segurou a resposta sobre o reality e começou pelo que a marca quer provar.
+A IA adiou a resposta sobre o reality e começou pelo que a marca quer provar.
 
 ## 1. O que a marca quer provar
 

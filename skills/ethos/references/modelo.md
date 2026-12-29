@@ -1,6 +1,6 @@
 # Modelos
 
-Apague o que não se aplica. Campo sem resposta fica como "falta decidir", e não em branco.
+Apague o que não se aplica. Registre "falta decidir" nos campos sem resposta.
 
 ## Ficha do território
 

@@ -1,6 +1,6 @@
 # Constância e medida
 
-Um território só vale se as pessoas passarem a ligar a marca ao tema. Isso leva tempo e pede um ponto de partida.
+Um território só cumpre a função quando as pessoas associam a marca ao tema. Isso leva tempo e exige uma medição inicial.
 
 ## O que se repete
 
@@ -13,7 +13,7 @@ Um território só vale se as pessoas passarem a ligar a marca ao tema. Isso lev
 Meça hoje, mesmo que o resultado seja zero:
 
 1. **Associação espontânea:** "Quando você pensa em [tema], que marcas vêm à cabeça?" Conte quantas pessoas citam a marca e quantas citam cada concorrente.
-2. **Associação com ajuda:** mostre uma lista de marcas, com a sua e outras que não atuam no tema, e pergunte quais têm a ver com ele. As que não atuam mostram quanto é chute.
+2. **Associação com ajuda:** mostre uma lista de marcas, com a sua e outras que não atuam no tema, e pergunte quais têm a ver com ele. As que não atuam mostram a proporção de respostas ao acaso.
 3. **O olhar:** "O que [marca] pensa ou faz sobre [tema]?" Resposta aberta. Compare com o ponto de vista escrito.
 4. **A parte do posicionamento** que o território deveria provar.
 
@@ -39,7 +39,7 @@ Sem um grupo de comparação (outra cidade, outra loja, quem não foi), só dá 
 
 ## Regra de saída
 
-Escreva no primeiro dia, enquanto ninguém está apegado:
+Escreva a regra no primeiro dia, antes que haja apego ao projeto:
 
 > Se em [data] a associação com [tema] não tiver saído de [ponto de partida] para pelo menos [valor], ou se a fronteira não tiver sido usada em nenhuma decisão, nós [encerramos / reduzimos / mudamos o olhar].
 

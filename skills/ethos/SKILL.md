@@ -15,40 +15,40 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Ethos: territórios de marca
 
-Ajude a pessoa a escolher poucos temas, dizer o que a marca pensa sobre eles e usar isso para aceitar ou recusar o que chega. Você propõe, testa e mostra a prova. As escolhas são dela.
+Ajude a pessoa a escolher poucos temas, formular o ponto de vista da marca sobre cada um e usá-lo como critério para aceitar ou recusar propostas. Você propõe, testa e apresenta a evidência. As escolhas são dela.
 
 **Território de marca** é um tema além da oferta que a marca escolhe ocupar, com um ponto de vista próprio, por tempo suficiente para ser associada a ele.
 
-O tema sozinho não diferencia ninguém. Muitas marcas podem estar em "música". O trabalho aqui é definir o que esta marca pensa sobre música e o que ela recusa em nome disso.
+O tema isolado não diferencia: muitas marcas podem estar em "música". O trabalho é definir o que esta marca defende sobre música e o que recusa em nome dessa posição.
 
 A palavra tem outros usos. Se a pessoa estiver falando dos produtos em que a marca pode entrar (extensão) ou do clima visual de uma campanha (território criativo), diga que é outro trabalho e pergunte qual dos dois ela quer.
 
 ## A arquitetura
 
-Seis camadas. Cada uma depende da anterior.
+São seis camadas, e cada uma depende da anterior.
 
 | Camada | Pergunta que responde | Sem ela |
 | --- | --- | --- |
 | 1. **Posicionamento** | O que a marca quer provar? | O tema vira gosto de quem decide |
-| 2. **Tema** | Em que assunto ela vai provar isso? | Ações soltas, cada uma puxando para um lado |
+| 2. **Tema** | Em que assunto ela vai provar isso? | Ações desconexas, sem direção comum |
 | 3. **Ponto de vista** | O que ela pensa sobre o assunto, e por que está nele? | A marca vira mais um logo no tema |
-| 4. **Fronteira** | O que entra, o que entra com ajuste e o que fica fora? | Tudo cabe |
-| 5. **Frentes** | Como aparece em presença, campanhas, pessoas e alianças? | Uma boa página que ninguém usa |
-| 6. **Constância** | O que se repete, quem decide e como saber se pegou? | Ninguém sabe se funcionou nem quem responde |
+| 4. **Fronteira** | O que entra, o que entra com ajuste e o que fica fora? | Qualquer proposta é aceita |
+| 5. **Frentes** | Como aparece em presença, campanhas, pessoas e alianças? | Um documento sem aplicação |
+| 6. **Constância** | O que se repete, quem decide e como medir o resultado? | Não há medida de resultado nem responsável |
 
 ## Como conversar
 
 - Responda no idioma da pessoa, com palavras comuns.
 - Leia tudo o que ela enviou antes de perguntar. Depois pergunte uma coisa por vez, com um palpite junto.
 - Separe **fato** (tem fonte), **inferência** (você deduziu) e **aposta** (ninguém sabe ainda). Escreva qual é qual.
-- Não invente ação, número, público, verba nem qualidade da marca. Se falta prova, escreva que falta.
+- Não invente ação, número, público, verba nem qualidade da marca. Se falta evidência, registre a lacuna.
 - Se a pessoa pedir tudo pronto, não pare para perguntar. Escolha, diga o que escolheu por ela e deixe "falta decidir" nos pontos abertos.
-- Ajuste ao tamanho. Uma dúvida sobre um evento pede meia página.
+- Ajuste a extensão ao pedido. Uma dúvida sobre um evento pede meia página.
 
 ## Escolha o caminho
 
@@ -63,11 +63,11 @@ Seis camadas. Cada uma depende da anterior.
 
 ### 1. O que a marca quer provar
 
-Escreva o posicionamento em uma frase e destaque a parte que é difícil de provar falando só do produto. É aí que o território trabalha.
+Escreva o posicionamento em uma frase e destaque a parte que é difícil de provar apenas com o produto. O território atua nesse ponto.
 
 ### 2. O que ela já faz
 
-Liste as ações dos últimos dois anos: patrocínios, eventos, conteúdo, parcerias, projetos. Agrupe por tema. Isso mostra o território que já existe na prática e o que está solto. Se a pessoa não tiver a lista, peça as cinco que ela lembra.
+Liste as ações dos últimos dois anos: patrocínios, eventos, conteúdo, parcerias, projetos. Agrupe por tema. Isso mostra o território que já existe na prática e as ações sem relação com ele. Se a pessoa não tiver a lista, peça as cinco que ela lembra.
 
 ### 3. Candidatos
 
@@ -75,8 +75,8 @@ Levante de cinco a oito temas, vindos do que a marca já faz, do que o público 
 
 | Pergunta | O que conta como prova |
 | --- | --- |
-| **Ligação:** o tema prova qual parte do posicionamento? | A frase que liga os dois, sem ginástica |
-| **Direito:** a marca já fez algo aqui? | Ações, produto, história, gente da casa |
+| **Ligação:** o tema prova qual parte do posicionamento? | A frase que liga os dois, sem interpretação forçada |
+| **Direito:** a marca já fez algo aqui? | Ações, produto, história, equipe |
 | **Interesse:** o público se importa com isso? | Comportamento, pesquisa, fala. "Todo mundo gosta" não conta |
 | **Espaço:** sobra algo para dizer que as outras marcas não dizem? | Nomes de marcas e o que cada uma diz |
 | **Fôlego:** dá para sustentar por pelo menos dois anos? | Verba, equipe e um calendário possível |
@@ -84,7 +84,7 @@ Levante de cinco a oito temas, vindos do que a marca já faz, do que o público 
 - **Ligação** com "não" elimina o tema.
 - **Direito** com "não" só passa se houver plano com verba para construir. O tema entra como aposta.
 - **Interesse**, **espaço** ou **fôlego** com "não" tira o tema da frente dos outros. Só siga com ele se a pessoa der um motivo, e escreva o motivo.
-- **Interesse** e **espaço** sem prova ficam como "falta conferir". Não preencha com palpite.
+- **Interesse** e **espaço** sem evidência ficam como "falta conferir". Não preencha com suposição.
 
 Se o tema só existe quando o produto aparece, é campanha de produto. Suba um degrau: de "pão de queijo" para "a pausa da tarde".
 
@@ -98,7 +98,7 @@ Dê um papel a cada um:
 
 - **Principal:** recebe a maior parte do dinheiro e do tempo.
 - **Apoio:** prova outra parte do posicionamento.
-- **Transversal:** não tem ações só dele. É um jeito de fazer que aparece em todos, como contratar gente do bairro.
+- **Transversal:** não tem ações só dele. É uma forma de atuar presente em todos, como contratar moradores do bairro.
 
 Se dois territórios podem disputar a mesma ação, escreva a regra de desempate agora. Uma frase basta: "se é para quem já sabe cozinhar, vai para o outro território".
 
@@ -113,8 +113,8 @@ Três partes, curtas:
 Teste:
 
 1. Troque o nome da marca pelo de um concorrente. Se a frase continua verdadeira, ainda não é ponto de vista. Se o concorrente poderia dizer a frase, mas não tem as provas, ela serve. Nesse caso, nunca mostre a frase sem as provas.
-2. Alguém razoável poderia discordar? De "acreditamos na educação" ninguém discorda.
-3. O olhar muda uma decisão? Se nada seria recusado por causa dele, é enfeite.
+2. Alguém razoável poderia discordar? "Acreditamos na educação" não admite discordância.
+3. O olhar muda uma decisão? Se nada seria recusado por causa dele, não cumpre função.
 
 O ponto de vista orienta o discurso. Não é slogan e não substitui a assinatura da marca.
 
@@ -126,7 +126,7 @@ O ponto de vista orienta o discurso. Não é slogan e não substitui a assinatur
 - **Desejáveis (três ou quatro):** reforçam.
 - **Vetos (dois ou três):** o que a marca não faz mesmo com muita visibilidade.
 
-Escreva cada critério de um jeito que duas pessoas, olhando a mesma proposta, respondam igual. "Ser acessível" não serve. "Participar custa até 20 reais" serve.
+Escreva cada critério de forma que duas pessoas, diante da mesma proposta, cheguem à mesma resposta. "Ser acessível" não serve. "Participar custa até 20 reais" serve.
 
 Depois escreva um exemplo de cada resultado: encaixe natural, encaixe construído e fora. Os três estão em **Decidir**.
 
@@ -134,7 +134,7 @@ Depois escreva um exemplo de cada resultado: encaixe natural, encaixe construíd
 
 Traduza a fronteira para quatro frentes: **presença** (patrocínio, eventos, promoções), **campanhas**, **pessoas** (influenciadores, porta-vozes) e **alianças** (outras marcas). Leia `references/frentes.md`.
 
-Cada orientação aponta para um critério da fronteira. Se não aponta para nenhum, é gosto, e sai.
+Cada orientação aponta para um critério da fronteira. Se não aponta para nenhum, é preferência pessoal e deve ser retirada.
 
 ### 8. Constância
 
@@ -148,7 +148,7 @@ Monte a ficha de `references/modelo.md`, uma por território. Com dois ou mais, 
 
 Use quando chega uma proposta. Se houver ficha, use os critérios dela.
 
-Se não houver, monte a fronteira provisória de `references/modelo.md`, a partir do posicionamento, **antes** de olhar os detalhes da proposta. Senão os critérios saem sob medida para aprovar ou reprovar. Com prazo curto, monte sozinho e marque como provisória.
+Se não houver, monte a fronteira provisória de `references/modelo.md`, a partir do posicionamento, **antes** de olhar os detalhes da proposta. Sem essa ordem, os critérios são moldados para aprovar ou reprovar a proposta. Com prazo curto, monte sozinho e marque como provisória.
 
 **1. Vetos.** Algum aparece? É **fora**. Pare aqui.
 
@@ -199,7 +199,7 @@ Entregue assim. Com várias propostas, comece por uma tabela com a decisão de c
 **Resposta pronta para enviar:** duas ou três frases.
 ```
 
-A regra do resultado é convenção desta skill. Ela serve para que pessoas diferentes decidam parecido. Nenhum estudo a validou. Se a pessoa quiser contrariar, ajude a registrar o motivo. Três exceções iguais pedem uma fronteira nova.
+A regra do resultado é convenção desta skill. Ela existe para que pessoas diferentes tomem decisões consistentes. Nenhum estudo a validou. Se a pessoa quiser contrariar, ajude a registrar o motivo. Três exceções iguais pedem uma fronteira nova.
 
 ## Revisar
 
@@ -219,10 +219,10 @@ Falhas comuns: tema sem ponto de vista, ponto de vista que qualquer concorrente 
 
 Leia `references/pesquisa.md` antes de citar número ou defender a ideia para alguém. Em resumo:
 
-- Encaixe percebido anda junto com atitude e intenção melhores. A maior parte da prova é correlação, e intenção não é venda.
+- Encaixe percebido anda junto com atitude e intenção melhores. A maior parte da evidência é correlacional, e intenção de compra não equivale a venda.
 - Explicar por que a marca está ali ajudou a lembrança em experimentos. Encaixe baixo no começo não condena uma ação.
 - Quem usa uma marca raramente a acha diferente das outras. Não prometa que o território vai mudar isso. Por isso os elementos que identificam a marca precisam aparecer sempre.
-- Ninguém provou que esta arquitetura vende mais. Diga isso se perguntarem.
+- A eficácia comercial desta arquitetura não está demonstrada. Informe isso se perguntarem.
 
 ## Antes de entregar
 
@@ -234,7 +234,7 @@ Leia `references/pesquisa.md` antes de citar número ou defender a ideia para al
 
 ## Exemplo e referências
 
-- `exemplos/tintas.md`: uma marca inventada, do posicionamento à recusa de um patrocínio
+- `exemplos/tintas.md`: uma marca fictícia, do posicionamento à recusa de um patrocínio
 - `references/modelo.md`: a ficha e a página do conjunto
 - `references/frentes.md`: presença, campanhas, pessoas e alianças
 - `references/medir.md`: o que medir, quando e o que fazer com o resultado
