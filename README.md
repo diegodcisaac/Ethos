@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Ethos e a frase: Os temas em que a marca quer estar, o que ela pensa sobre eles e o que recusar. À direita, a ursa Chocolat em cena">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Ethos e a frase: Os territórios da marca, o ponto de vista em cada um e os critérios para aceitar ou recusar. À direita, a ursa Chocolat em cena">
 </picture>
 
 # Ethos: territórios de marca
